@@ -1,0 +1,799 @@
+﻿STATUS:
+## main
+D  atv_2/atv2_flutter
+A  atv_2/atv2_flutter/.gitignore
+A  atv_2/atv2_flutter/.metadata
+A  atv_2/atv2_flutter/README.md
+A  atv_2/atv2_flutter/analysis_options.yaml
+A  atv_2/atv2_flutter/android/.gitignore
+A  atv_2/atv2_flutter/android/app/build.gradle
+A  atv_2/atv2_flutter/android/app/src/debug/AndroidManifest.xml
+A  atv_2/atv2_flutter/android/app/src/main/AndroidManifest.xml
+A  atv_2/atv2_flutter/android/app/src/main/kotlin/com/example/atv2/MainActivity.kt
+A  atv_2/atv2_flutter/android/app/src/main/res/drawable-v21/launch_background.xml
+A  atv_2/atv2_flutter/android/app/src/main/res/drawable/launch_background.xml
+A  atv_2/atv2_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+A  atv_2/atv2_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+A  atv_2/atv2_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+A  atv_2/atv2_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+A  atv_2/atv2_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+A  atv_2/atv2_flutter/android/app/src/main/res/values-night/styles.xml
+A  atv_2/atv2_flutter/android/app/src/main/res/values/styles.xml
+A  atv_2/atv2_flutter/android/app/src/profile/AndroidManifest.xml
+A  atv_2/atv2_flutter/android/build.gradle
+A  atv_2/atv2_flutter/android/gradle.properties
+A  atv_2/atv2_flutter/android/gradle/wrapper/gradle-wrapper.properties
+A  atv_2/atv2_flutter/android/settings.gradle
+A  atv_2/atv2_flutter/assets/img/game1.jfif
+A  atv_2/atv2_flutter/assets/img/game2.webp
+A  atv_2/atv2_flutter/assets/img/game3.jfif
+A  atv_2/atv2_flutter/assets/img/game3.png
+A  atv_2/atv2_flutter/assets/img/game4.jpg
+A  atv_2/atv2_flutter/assets/img/game5.jpg
+A  atv_2/atv2_flutter/assets/img/game6.jpg
+A  atv_2/atv2_flutter/assets/img/game7.jpg
+A  atv_2/atv2_flutter/assets/img/game8.jpg
+A  atv_2/atv2_flutter/assets/img/game9.png
+A  atv_2/atv2_flutter/assets/img/p1.jpg
+A  atv_2/atv2_flutter/assets/img/p2.jpg
+A  atv_2/atv2_flutter/assets/img/p3.jpg
+A  atv_2/atv2_flutter/assets/img/p4.heic
+A  atv_2/atv2_flutter/assets/img/p5.jpg
+A  atv_2/atv2_flutter/ios/.gitignore
+A  atv_2/atv2_flutter/ios/Flutter/AppFrameworkInfo.plist
+A  atv_2/atv2_flutter/ios/Flutter/Debug.xcconfig
+A  atv_2/atv2_flutter/ios/Flutter/Release.xcconfig
+A  atv_2/atv2_flutter/ios/Runner.xcodeproj/project.pbxproj
+A  atv_2/atv2_flutter/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+A  atv_2/atv2_flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_2/atv2_flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+A  atv_2/atv2_flutter/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+A  atv_2/atv2_flutter/ios/Runner.xcworkspace/contents.xcworkspacedata
+A  atv_2/atv2_flutter/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_2/atv2_flutter/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+A  atv_2/atv2_flutter/ios/Runner/AppDelegate.swift
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+A  atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+A  atv_2/atv2_flutter/ios/Runner/Base.lproj/LaunchScreen.storyboard
+A  atv_2/atv2_flutter/ios/Runner/Base.lproj/Main.storyboard
+A  atv_2/atv2_flutter/ios/Runner/Info.plist
+A  atv_2/atv2_flutter/ios/Runner/Runner-Bridging-Header.h
+A  atv_2/atv2_flutter/ios/RunnerTests/RunnerTests.swift
+A  atv_2/atv2_flutter/lib/main.dart
+A  atv_2/atv2_flutter/lib/pages/home.dart
+A  atv_2/atv2_flutter/lib/pages/pag2.dart
+A  atv_2/atv2_flutter/lib/pages/pag3.dart
+A  atv_2/atv2_flutter/lib/pages/pag4.dart
+A  atv_2/atv2_flutter/linux/.gitignore
+A  atv_2/atv2_flutter/linux/CMakeLists.txt
+A  atv_2/atv2_flutter/linux/flutter/CMakeLists.txt
+A  atv_2/atv2_flutter/linux/flutter/generated_plugin_registrant.cc
+A  atv_2/atv2_flutter/linux/flutter/generated_plugin_registrant.h
+A  atv_2/atv2_flutter/linux/flutter/generated_plugins.cmake
+A  atv_2/atv2_flutter/linux/runner/CMakeLists.txt
+A  atv_2/atv2_flutter/linux/runner/main.cc
+A  atv_2/atv2_flutter/linux/runner/my_application.cc
+A  atv_2/atv2_flutter/linux/runner/my_application.h
+A  atv_2/atv2_flutter/macos/.gitignore
+A  atv_2/atv2_flutter/macos/Flutter/Flutter-Debug.xcconfig
+A  atv_2/atv2_flutter/macos/Flutter/Flutter-Release.xcconfig
+A  atv_2/atv2_flutter/macos/Flutter/GeneratedPluginRegistrant.swift
+A  atv_2/atv2_flutter/macos/Runner.xcodeproj/project.pbxproj
+A  atv_2/atv2_flutter/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_2/atv2_flutter/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+A  atv_2/atv2_flutter/macos/Runner.xcworkspace/contents.xcworkspacedata
+A  atv_2/atv2_flutter/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_2/atv2_flutter/macos/Runner/AppDelegate.swift
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+A  atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+A  atv_2/atv2_flutter/macos/Runner/Base.lproj/MainMenu.xib
+A  atv_2/atv2_flutter/macos/Runner/Configs/AppInfo.xcconfig
+A  atv_2/atv2_flutter/macos/Runner/Configs/Debug.xcconfig
+A  atv_2/atv2_flutter/macos/Runner/Configs/Release.xcconfig
+A  atv_2/atv2_flutter/macos/Runner/Configs/Warnings.xcconfig
+A  atv_2/atv2_flutter/macos/Runner/DebugProfile.entitlements
+A  atv_2/atv2_flutter/macos/Runner/Info.plist
+A  atv_2/atv2_flutter/macos/Runner/MainFlutterWindow.swift
+A  atv_2/atv2_flutter/macos/Runner/Release.entitlements
+A  atv_2/atv2_flutter/macos/RunnerTests/RunnerTests.swift
+A  atv_2/atv2_flutter/pubspec.lock
+A  atv_2/atv2_flutter/pubspec.yaml
+A  atv_2/atv2_flutter/test/widget_test.dart
+A  atv_2/atv2_flutter/web/favicon.png
+A  atv_2/atv2_flutter/web/icons/Icon-192.png
+A  atv_2/atv2_flutter/web/icons/Icon-512.png
+A  atv_2/atv2_flutter/web/icons/Icon-maskable-192.png
+A  atv_2/atv2_flutter/web/icons/Icon-maskable-512.png
+A  atv_2/atv2_flutter/web/index.html
+A  atv_2/atv2_flutter/web/manifest.json
+D  atv_login/login_flutter
+A  atv_login/login_flutter/atv2/.gitignore
+A  atv_login/login_flutter/atv2/.metadata
+A  atv_login/login_flutter/atv2/README.md
+A  atv_login/login_flutter/atv2/analysis_options.yaml
+A  atv_login/login_flutter/atv2/android/.gitignore
+A  atv_login/login_flutter/atv2/android/app/build.gradle.kts
+A  atv_login/login_flutter/atv2/android/app/src/debug/AndroidManifest.xml
+A  atv_login/login_flutter/atv2/android/app/src/main/AndroidManifest.xml
+A  atv_login/login_flutter/atv2/android/app/src/main/kotlin/com/example/atv2/MainActivity.kt
+A  atv_login/login_flutter/atv2/android/app/src/main/res/drawable-v21/launch_background.xml
+A  atv_login/login_flutter/atv2/android/app/src/main/res/drawable/launch_background.xml
+A  atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+A  atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+A  atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+A  atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+A  atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+A  atv_login/login_flutter/atv2/android/app/src/main/res/values-night/styles.xml
+A  atv_login/login_flutter/atv2/android/app/src/main/res/values/styles.xml
+A  atv_login/login_flutter/atv2/android/app/src/profile/AndroidManifest.xml
+A  atv_login/login_flutter/atv2/android/build.gradle.kts
+A  atv_login/login_flutter/atv2/android/gradle.properties
+A  atv_login/login_flutter/atv2/android/gradle/wrapper/gradle-wrapper.properties
+A  atv_login/login_flutter/atv2/android/settings.gradle.kts
+A  atv_login/login_flutter/atv2/ios/.gitignore
+A  atv_login/login_flutter/atv2/ios/Flutter/AppFrameworkInfo.plist
+A  atv_login/login_flutter/atv2/ios/Flutter/Debug.xcconfig
+A  atv_login/login_flutter/atv2/ios/Flutter/Release.xcconfig
+A  atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.pbxproj
+A  atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+A  atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+A  atv_login/login_flutter/atv2/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+A  atv_login/login_flutter/atv2/ios/Runner.xcworkspace/contents.xcworkspacedata
+A  atv_login/login_flutter/atv2/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/atv2/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+A  atv_login/login_flutter/atv2/ios/Runner/AppDelegate.swift
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+A  atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+A  atv_login/login_flutter/atv2/ios/Runner/Base.lproj/LaunchScreen.storyboard
+A  atv_login/login_flutter/atv2/ios/Runner/Base.lproj/Main.storyboard
+A  atv_login/login_flutter/atv2/ios/Runner/Info.plist
+A  atv_login/login_flutter/atv2/ios/Runner/Runner-Bridging-Header.h
+A  atv_login/login_flutter/atv2/ios/RunnerTests/RunnerTests.swift
+A  atv_login/login_flutter/atv2/lib/main.dart
+A  atv_login/login_flutter/atv2/lib/pag/tela_detalhes.dart
+A  atv_login/login_flutter/atv2/lib/pag/tela_home.dart
+A  atv_login/login_flutter/atv2/lib/pag/tela_revisao.dart
+A  atv_login/login_flutter/atv2/linux/.gitignore
+A  atv_login/login_flutter/atv2/linux/CMakeLists.txt
+A  atv_login/login_flutter/atv2/linux/flutter/CMakeLists.txt
+A  atv_login/login_flutter/atv2/linux/flutter/generated_plugin_registrant.cc
+A  atv_login/login_flutter/atv2/linux/flutter/generated_plugin_registrant.h
+A  atv_login/login_flutter/atv2/linux/flutter/generated_plugins.cmake
+A  atv_login/login_flutter/atv2/linux/runner/CMakeLists.txt
+A  atv_login/login_flutter/atv2/linux/runner/main.cc
+A  atv_login/login_flutter/atv2/linux/runner/my_application.cc
+A  atv_login/login_flutter/atv2/linux/runner/my_application.h
+A  atv_login/login_flutter/atv2/macos/.gitignore
+A  atv_login/login_flutter/atv2/macos/Flutter/Flutter-Debug.xcconfig
+A  atv_login/login_flutter/atv2/macos/Flutter/Flutter-Release.xcconfig
+A  atv_login/login_flutter/atv2/macos/Flutter/GeneratedPluginRegistrant.swift
+A  atv_login/login_flutter/atv2/macos/Runner.xcodeproj/project.pbxproj
+A  atv_login/login_flutter/atv2/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/atv2/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+A  atv_login/login_flutter/atv2/macos/Runner.xcworkspace/contents.xcworkspacedata
+A  atv_login/login_flutter/atv2/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/atv2/macos/Runner/AppDelegate.swift
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+A  atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+A  atv_login/login_flutter/atv2/macos/Runner/Base.lproj/MainMenu.xib
+A  atv_login/login_flutter/atv2/macos/Runner/Configs/AppInfo.xcconfig
+A  atv_login/login_flutter/atv2/macos/Runner/Configs/Debug.xcconfig
+A  atv_login/login_flutter/atv2/macos/Runner/Configs/Release.xcconfig
+A  atv_login/login_flutter/atv2/macos/Runner/Configs/Warnings.xcconfig
+A  atv_login/login_flutter/atv2/macos/Runner/DebugProfile.entitlements
+A  atv_login/login_flutter/atv2/macos/Runner/Info.plist
+A  atv_login/login_flutter/atv2/macos/Runner/MainFlutterWindow.swift
+A  atv_login/login_flutter/atv2/macos/Runner/Release.entitlements
+A  atv_login/login_flutter/atv2/macos/RunnerTests/RunnerTests.swift
+A  atv_login/login_flutter/atv2/pubspec.lock
+A  atv_login/login_flutter/atv2/pubspec.yaml
+A  atv_login/login_flutter/atv2/test/widget_test.dart
+A  atv_login/login_flutter/atv2/web/favicon.png
+A  atv_login/login_flutter/atv2/web/icons/Icon-192.png
+A  atv_login/login_flutter/atv2/web/icons/Icon-512.png
+A  atv_login/login_flutter/atv2/web/icons/Icon-maskable-192.png
+A  atv_login/login_flutter/atv2/web/icons/Icon-maskable-512.png
+A  atv_login/login_flutter/atv2/web/index.html
+A  atv_login/login_flutter/atv2/web/manifest.json
+A  atv_login/login_flutter/atv2/windows/.gitignore
+A  atv_login/login_flutter/atv2/windows/CMakeLists.txt
+A  atv_login/login_flutter/atv2/windows/flutter/CMakeLists.txt
+A  atv_login/login_flutter/atv2/windows/flutter/generated_plugin_registrant.cc
+A  atv_login/login_flutter/atv2/windows/flutter/generated_plugin_registrant.h
+A  atv_login/login_flutter/atv2/windows/flutter/generated_plugins.cmake
+A  atv_login/login_flutter/atv2/windows/runner/CMakeLists.txt
+A  atv_login/login_flutter/atv2/windows/runner/Runner.rc
+A  atv_login/login_flutter/atv2/windows/runner/flutter_window.cpp
+A  atv_login/login_flutter/atv2/windows/runner/flutter_window.h
+A  atv_login/login_flutter/atv2/windows/runner/main.cpp
+A  atv_login/login_flutter/atv2/windows/runner/resource.h
+A  atv_login/login_flutter/atv2/windows/runner/resources/app_icon.ico
+A  atv_login/login_flutter/atv2/windows/runner/runner.exe.manifest
+A  atv_login/login_flutter/atv2/windows/runner/utils.cpp
+A  atv_login/login_flutter/atv2/windows/runner/utils.h
+A  atv_login/login_flutter/atv2/windows/runner/win32_window.cpp
+A  atv_login/login_flutter/atv2/windows/runner/win32_window.h
+A  atv_login/login_flutter/aula1/aula1/.gitignore
+A  atv_login/login_flutter/aula1/aula1/.metadata
+A  atv_login/login_flutter/aula1/aula1/README.md
+A  atv_login/login_flutter/aula1/aula1/analysis_options.yaml
+A  atv_login/login_flutter/aula1/aula1/android/.gitignore
+A  atv_login/login_flutter/aula1/aula1/android/app/build.gradle.kts
+A  atv_login/login_flutter/aula1/aula1/android/app/src/debug/AndroidManifest.xml
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/AndroidManifest.xml
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/kotlin/com/example/aula1/MainActivity.kt
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/drawable-v21/launch_background.xml
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/drawable/launch_background.xml
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/values-night/styles.xml
+A  atv_login/login_flutter/aula1/aula1/android/app/src/main/res/values/styles.xml
+A  atv_login/login_flutter/aula1/aula1/android/app/src/profile/AndroidManifest.xml
+A  atv_login/login_flutter/aula1/aula1/android/build.gradle.kts
+A  atv_login/login_flutter/aula1/aula1/android/gradle.properties
+A  atv_login/login_flutter/aula1/aula1/android/gradle/wrapper/gradle-wrapper.properties
+A  atv_login/login_flutter/aula1/aula1/android/settings.gradle.kts
+A  atv_login/login_flutter/aula1/aula1/ios/.gitignore
+A  atv_login/login_flutter/aula1/aula1/ios/Flutter/AppFrameworkInfo.plist
+A  atv_login/login_flutter/aula1/aula1/ios/Flutter/Debug.xcconfig
+A  atv_login/login_flutter/aula1/aula1/ios/Flutter/Release.xcconfig
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.pbxproj
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcworkspace/contents.xcworkspacedata
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/aula1/aula1/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/AppDelegate.swift
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Base.lproj/LaunchScreen.storyboard
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Base.lproj/Main.storyboard
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Info.plist
+A  atv_login/login_flutter/aula1/aula1/ios/Runner/Runner-Bridging-Header.h
+A  atv_login/login_flutter/aula1/aula1/ios/RunnerTests/RunnerTests.swift
+A  atv_login/login_flutter/aula1/aula1/lib/main.dart
+A  atv_login/login_flutter/aula1/aula1/linux/.gitignore
+A  atv_login/login_flutter/aula1/aula1/linux/CMakeLists.txt
+A  atv_login/login_flutter/aula1/aula1/linux/flutter/CMakeLists.txt
+A  atv_login/login_flutter/aula1/aula1/linux/flutter/generated_plugin_registrant.cc
+A  atv_login/login_flutter/aula1/aula1/linux/flutter/generated_plugin_registrant.h
+A  atv_login/login_flutter/aula1/aula1/linux/flutter/generated_plugins.cmake
+A  atv_login/login_flutter/aula1/aula1/linux/runner/CMakeLists.txt
+A  atv_login/login_flutter/aula1/aula1/linux/runner/main.cc
+A  atv_login/login_flutter/aula1/aula1/linux/runner/my_application.cc
+A  atv_login/login_flutter/aula1/aula1/linux/runner/my_application.h
+A  atv_login/login_flutter/aula1/aula1/macos/.gitignore
+A  atv_login/login_flutter/aula1/aula1/macos/Flutter/Flutter-Debug.xcconfig
+A  atv_login/login_flutter/aula1/aula1/macos/Flutter/Flutter-Release.xcconfig
+A  atv_login/login_flutter/aula1/aula1/macos/Flutter/GeneratedPluginRegistrant.swift
+A  atv_login/login_flutter/aula1/aula1/macos/Runner.xcodeproj/project.pbxproj
+A  atv_login/login_flutter/aula1/aula1/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/aula1/aula1/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+A  atv_login/login_flutter/aula1/aula1/macos/Runner.xcworkspace/contents.xcworkspacedata
+A  atv_login/login_flutter/aula1/aula1/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/AppDelegate.swift
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Base.lproj/MainMenu.xib
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/AppInfo.xcconfig
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/Debug.xcconfig
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/Release.xcconfig
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/Warnings.xcconfig
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/DebugProfile.entitlements
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Info.plist
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/MainFlutterWindow.swift
+A  atv_login/login_flutter/aula1/aula1/macos/Runner/Release.entitlements
+A  atv_login/login_flutter/aula1/aula1/macos/RunnerTests/RunnerTests.swift
+A  atv_login/login_flutter/aula1/aula1/pubspec.lock
+A  atv_login/login_flutter/aula1/aula1/pubspec.yaml
+A  atv_login/login_flutter/aula1/aula1/test/widget_test.dart
+A  atv_login/login_flutter/aula1/aula1/web/favicon.png
+A  atv_login/login_flutter/aula1/aula1/web/icons/Icon-192.png
+A  atv_login/login_flutter/aula1/aula1/web/icons/Icon-512.png
+A  atv_login/login_flutter/aula1/aula1/web/icons/Icon-maskable-192.png
+A  atv_login/login_flutter/aula1/aula1/web/icons/Icon-maskable-512.png
+A  atv_login/login_flutter/aula1/aula1/web/index.html
+A  atv_login/login_flutter/aula1/aula1/web/manifest.json
+A  atv_login/login_flutter/aula1/aula1/windows/.gitignore
+A  atv_login/login_flutter/aula1/aula1/windows/CMakeLists.txt
+A  atv_login/login_flutter/aula1/aula1/windows/flutter/CMakeLists.txt
+A  atv_login/login_flutter/aula1/aula1/windows/flutter/generated_plugin_registrant.cc
+A  atv_login/login_flutter/aula1/aula1/windows/flutter/generated_plugin_registrant.h
+A  atv_login/login_flutter/aula1/aula1/windows/flutter/generated_plugins.cmake
+A  atv_login/login_flutter/aula1/aula1/windows/runner/CMakeLists.txt
+A  atv_login/login_flutter/aula1/aula1/windows/runner/Runner.rc
+A  atv_login/login_flutter/aula1/aula1/windows/runner/flutter_window.cpp
+A  atv_login/login_flutter/aula1/aula1/windows/runner/flutter_window.h
+A  atv_login/login_flutter/aula1/aula1/windows/runner/main.cpp
+A  atv_login/login_flutter/aula1/aula1/windows/runner/resource.h
+A  atv_login/login_flutter/aula1/aula1/windows/runner/resources/app_icon.ico
+A  atv_login/login_flutter/aula1/aula1/windows/runner/runner.exe.manifest
+A  atv_login/login_flutter/aula1/aula1/windows/runner/utils.cpp
+A  atv_login/login_flutter/aula1/aula1/windows/runner/utils.h
+A  atv_login/login_flutter/aula1/aula1/windows/runner/win32_window.cpp
+A  atv_login/login_flutter/aula1/aula1/windows/runner/win32_window.h
+A  "atv_login/login_flutter/download_rede_interna (6).zip"
+?? git_cached_files.txt
+?? git_check.txt
+?? temp_git_check.txt
+---
+NESTED .git dirs:
+C:\Users\Lucas Salman Resende\Downloads\repoFlutter\.git
+---
+GIT LS-FILES atv_2/atv2_flutter:
+100644 79c113f9b50178eefaedb999950fa206eaf6d645 0	atv_2/atv2_flutter/.gitignore
+100644 b70e83284f64ccd3bcd5803e1ae82eb27c8e0c8e 0	atv_2/atv2_flutter/.metadata
+100644 8e4356bf8cb5a4dbed3e3741138974e1b2437008 0	atv_2/atv2_flutter/README.md
+100644 0d2902135caece481a035652d88970c80e29cc7e 0	atv_2/atv2_flutter/analysis_options.yaml
+100644 55afd919c6591c63bfcfda8a5ce8a60acc7666ca 0	atv_2/atv2_flutter/android/.gitignore
+100644 c4e3e31d5d2dc91df38a55aec93ecfd1c0ab631e 0	atv_2/atv2_flutter/android/app/build.gradle
+100644 399f6981d5d35475eb18e6068ae67cdd7c731978 0	atv_2/atv2_flutter/android/app/src/debug/AndroidManifest.xml
+100644 5f63ba416f4d35fa0117a618d64b217bf4ba82f7 0	atv_2/atv2_flutter/android/app/src/main/AndroidManifest.xml
+100644 f3c9c4f52839c1263cd62e18e814ad5f61d8ad60 0	atv_2/atv2_flutter/android/app/src/main/kotlin/com/example/atv2/MainActivity.kt
+100644 f74085f3f6a2b995f8ad1f9ff7b2c46dc118a9e0 0	atv_2/atv2_flutter/android/app/src/main/res/drawable-v21/launch_background.xml
+100644 304732f8842013497e14bd02f67a55f2614fb8f7 0	atv_2/atv2_flutter/android/app/src/main/res/drawable/launch_background.xml
+100644 db77bb4b7b0906d62b1847e87f15cdcacf6a4f29 0	atv_2/atv2_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+100644 17987b79bb8a35cc66c3c1fd44f5a5526c1b78be 0	atv_2/atv2_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+100644 09d4391482be68e9e4a07fab769b5de337d16eb1 0	atv_2/atv2_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+100644 d5f1c8d34e7a88e3f88bea192c3a370d44689c3c 0	atv_2/atv2_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+100644 4d6372eebdb28e45604e46eeda8dd24651419bc0 0	atv_2/atv2_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+100644 06952be745f9fa6fa75196e830d9578eb2ee631d 0	atv_2/atv2_flutter/android/app/src/main/res/values-night/styles.xml
+100644 cb1ef88056edd1caf99a935e434e7ff6943a0ef6 0	atv_2/atv2_flutter/android/app/src/main/res/values/styles.xml
+100644 399f6981d5d35475eb18e6068ae67cdd7c731978 0	atv_2/atv2_flutter/android/app/src/profile/AndroidManifest.xml
+100644 d2ffbffa4cd251cc00b2b93a5efc2a0213460220 0	atv_2/atv2_flutter/android/build.gradle
+100644 2597170821647d2bd8b150d973a35d27c99a5f44 0	atv_2/atv2_flutter/android/gradle.properties
+100644 7bb2df6ba6ea53ebbee820728a3eef274ddd71bd 0	atv_2/atv2_flutter/android/gradle/wrapper/gradle-wrapper.properties
+100644 b9e43bd37614c4e28ab1d41c3d6a262832ce26e4 0	atv_2/atv2_flutter/android/settings.gradle
+100644 5813e327becec3a1923f78975843484a6f0ea860 0	atv_2/atv2_flutter/assets/img/game1.jfif
+100644 d766b7166ed4b0584fa095e1097dbba8d9540fc7 0	atv_2/atv2_flutter/assets/img/game2.webp
+100644 f12c0e75250feaaaff5d1c95e6a9fc8d5de26300 0	atv_2/atv2_flutter/assets/img/game3.jfif
+100644 9cd02fc704b0de84007c3a69c69b2a17db2183b4 0	atv_2/atv2_flutter/assets/img/game3.png
+100644 c5378aa2580f2da542397a6f8aa998b20f85fcec 0	atv_2/atv2_flutter/assets/img/game4.jpg
+100644 97d0bcd7247f782ff7c3e3d7c934a358e38508aa 0	atv_2/atv2_flutter/assets/img/game5.jpg
+100644 580028c924aabd62d48621a49dcba79ed5219383 0	atv_2/atv2_flutter/assets/img/game6.jpg
+100644 715c69d1ebc8c9a8aafe9ff6a9d26cbba5a0669e 0	atv_2/atv2_flutter/assets/img/game7.jpg
+100644 3eb22e1db140aaa08b1ea0984da23a5c9ccd9e50 0	atv_2/atv2_flutter/assets/img/game8.jpg
+100644 b92831a48d66c978f4424b19d379f17fdb48385a 0	atv_2/atv2_flutter/assets/img/game9.png
+100644 43c8fbcf8e3c0e9ab6421663f6147d3dd2df98f0 0	atv_2/atv2_flutter/assets/img/p1.jpg
+100644 a4727ecb5eace2ea57d490da05c83c73ed092899 0	atv_2/atv2_flutter/assets/img/p2.jpg
+100644 569511c8a682c28477e3aff3706ff2d9df7f7847 0	atv_2/atv2_flutter/assets/img/p3.jpg
+100644 3f45156fb0670d07fe5c7c79023e0daf043e5a41 0	atv_2/atv2_flutter/assets/img/p4.heic
+100644 1aee0eaeb77cda183131eae197fce94d50e5bbcb 0	atv_2/atv2_flutter/assets/img/p5.jpg
+100644 7a7f9873ad7dceb4dc17087fb06c800fa0191376 0	atv_2/atv2_flutter/ios/.gitignore
+100644 7c56964006274498b0edaa77763cdd72c6d42b6a 0	atv_2/atv2_flutter/ios/Flutter/AppFrameworkInfo.plist
+100644 592ceee85b89bd111b779db6116b130509ab6d4b 0	atv_2/atv2_flutter/ios/Flutter/Debug.xcconfig
+100644 592ceee85b89bd111b779db6116b130509ab6d4b 0	atv_2/atv2_flutter/ios/Flutter/Release.xcconfig
+100644 a944b84c964cef10881e1577dc1ade5faa800e72 0	atv_2/atv2_flutter/ios/Runner.xcodeproj/project.pbxproj
+100644 919434a6254f0e9651f402737811be6634a03e9c 0	atv_2/atv2_flutter/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_2/atv2_flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644 0	atv_2/atv2_flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+100644 8e3ca5dfe1936519e96475be8d0b5ff5faa43727 0	atv_2/atv2_flutter/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+100644 1d526a16ed0f1cd0c2409d848bf489b93fefa3b2 0	atv_2/atv2_flutter/ios/Runner.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_2/atv2_flutter/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644 0	atv_2/atv2_flutter/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+100644 626664468b8914efda0addf1322b12b8c0071710 0	atv_2/atv2_flutter/ios/Runner/AppDelegate.swift
+100644 d36b1fab2d9dea668a4f83df94d525897d9e68dd 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+100644 dc9ada4725e9b0ddb1deab583e5b5102493aa332 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+100644 7353c41ecf9ca08017312dc233d9830079b50717 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+100644 797d452e458972bab9d994556c8305db4c827017 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+100644 6ed2d933e1120817fe9182483a228007b18ab6ae 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+100644 4cd7b0099ca80c806f8fe495613e8d6c69460d76 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+100644 fe730945a01f64a61e2235dbe3f45b08f7729182 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+100644 321773cd857a8a0f0c9c7d3dc3f5ff4fb298dc10 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+100644 797d452e458972bab9d994556c8305db4c827017 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+100644 502f463a9bc882b461c96aadf492d1729e49e725 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+100644 0ec303439225b78712f49115768196d8d76f6790 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+100644 0ec303439225b78712f49115768196d8d76f6790 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+100644 e9f5fea27c705180eb716271f41b582e76dcbd90 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+100644 84ac32ae7d989f82d5e46a60405adcc8279e8001 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+100644 8953cba09064923c5daf2d37e7c3c836ccdd794b 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+100644 0467bf12aa4d28f374bb26596605a46dcbb3e7c8 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+100644 0bedcf2fd46788ae3a01a423467513ff59b5c120 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+100644 89c2725b70f1882be97f5214fafe22d27a0ec01e 0	atv_2/atv2_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+100644 f2e259c7c9390ff69a6bbe1e0907e6dc366848e7 0	atv_2/atv2_flutter/ios/Runner/Base.lproj/LaunchScreen.storyboard
+100644 f3c28516fb38e64d88cfcf5fb1791175df078f2f 0	atv_2/atv2_flutter/ios/Runner/Base.lproj/Main.storyboard
+100644 b2a2740ddd2ca6c1b22a19b5fded0d6bcdfd349a 0	atv_2/atv2_flutter/ios/Runner/Info.plist
+100644 308a2a560b42f17aaf3c36e4e9c8cd07182fbb7e 0	atv_2/atv2_flutter/ios/Runner/Runner-Bridging-Header.h
+100644 86a7c3b1b6119f7dbdb8cec74f1b5b3e076bf949 0	atv_2/atv2_flutter/ios/RunnerTests/RunnerTests.swift
+100644 65a99a62377600a9c85a2649db1eec8e3bf55716 0	atv_2/atv2_flutter/lib/main.dart
+100644 7acf6984457325a189080e60f03ee3cd14fadb54 0	atv_2/atv2_flutter/lib/pages/home.dart
+100644 70af63a5287c03f8569d9662ed5b5356bb5cf359 0	atv_2/atv2_flutter/lib/pages/pag2.dart
+100644 168d8f94ba6d15bbb836824246e9dc914644190e 0	atv_2/atv2_flutter/lib/pages/pag3.dart
+100644 ede6852b622be690c160178a89f9ecc04900c665 0	atv_2/atv2_flutter/lib/pages/pag4.dart
+100644 d3896c98444fbe7288d434169a28c532258a4466 0	atv_2/atv2_flutter/linux/.gitignore
+100644 f5d22987c315d1ec3c89b638adad1ef3afd12f8c 0	atv_2/atv2_flutter/linux/CMakeLists.txt
+100644 d5bd01648a96d50136b2a97c8bb9aa5b711f6c39 0	atv_2/atv2_flutter/linux/flutter/CMakeLists.txt
+100644 f6f23bfe970ffe22ab2e64b10b6ae24575915cda 0	atv_2/atv2_flutter/linux/flutter/generated_plugin_registrant.cc
+100644 e0f0a47bc08f30b550b47b01de4c9206b6824dd9 0	atv_2/atv2_flutter/linux/flutter/generated_plugin_registrant.h
+100644 f16b4c34213acd9dbc719b4548786853e6e9503b 0	atv_2/atv2_flutter/linux/flutter/generated_plugins.cmake
+100644 e97dabc7028e16c6d9ec74f1e2fb677a93ba81b5 0	atv_2/atv2_flutter/linux/runner/CMakeLists.txt
+100644 e7c5c54370372a4cdde7288a32733998d87bd767 0	atv_2/atv2_flutter/linux/runner/main.cc
+100644 55b9f0495512d7972cabc0b366deab06075fe12a 0	atv_2/atv2_flutter/linux/runner/my_application.cc
+100644 72271d5e41701cfbffad74d38640bf9cc7c1f7be 0	atv_2/atv2_flutter/linux/runner/my_application.h
+100644 746adbb6b9e14b7e685c91e280a4d37a672afbd8 0	atv_2/atv2_flutter/macos/.gitignore
+100644 c2efd0b608ba84712fb3e1d01122468a50c7fba1 0	atv_2/atv2_flutter/macos/Flutter/Flutter-Debug.xcconfig
+100644 c2efd0b608ba84712fb3e1d01122468a50c7fba1 0	atv_2/atv2_flutter/macos/Flutter/Flutter-Release.xcconfig
+100644 8236f5728c63e5c23669d097ca1aa74d0058a88b 0	atv_2/atv2_flutter/macos/Flutter/GeneratedPluginRegistrant.swift
+100644 da8a724060e2e3881b5af45419cb1861d38565e1 0	atv_2/atv2_flutter/macos/Runner.xcodeproj/project.pbxproj
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_2/atv2_flutter/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 7b96de4b55901d72f1562c15051886bb0ab7a1b4 0	atv_2/atv2_flutter/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+100644 1d526a16ed0f1cd0c2409d848bf489b93fefa3b2 0	atv_2/atv2_flutter/macos/Runner.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_2/atv2_flutter/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 b3c176141221dbe2b40d3e36942b15068ba48677 0	atv_2/atv2_flutter/macos/Runner/AppDelegate.swift
+100644 a2ec33f19f110ebff51a23342d7bc29ec9a1aaa6 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+100644 82b6f9d9a33e198f5747104729e1fcef999772a5 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+100644 13b35eba55c6dabc3aac36f33d859266c18fa0d0 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+100644 0a3f5fa40fb3d1e0710331a48de5d256da3f275d 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+100644 bdb57226d5f2bd20f11934f4903f16459cf52379 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+100644 f083318e09ca1b6b8484b1694a149f0c5d5cac1d 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+100644 326c0e72c9d820600887813b3b98d0dd69c5d4e8 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+100644 2f1632cfddf3d9dade342351e627a0a75609fb46 0	atv_2/atv2_flutter/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+100644 80e867a4e06b4dc26d0a2b327cbd54041addc50a 0	atv_2/atv2_flutter/macos/Runner/Base.lproj/MainMenu.xib
+100644 c0ed0e9f04dc8d00b5a53380a17b7760b572c598 0	atv_2/atv2_flutter/macos/Runner/Configs/AppInfo.xcconfig
+100644 36b0fd9464f45b33f482e64bea579787e142affa 0	atv_2/atv2_flutter/macos/Runner/Configs/Debug.xcconfig
+100644 dff4f49561c816f70eaea557d889d31cf63447ac 0	atv_2/atv2_flutter/macos/Runner/Configs/Release.xcconfig
+100644 42bcbf4780b187e80025b7917058bcb882012aa1 0	atv_2/atv2_flutter/macos/Runner/Configs/Warnings.xcconfig
+100644 dddb8a30c851e7ef5b16a9108934bd1217b6b43f 0	atv_2/atv2_flutter/macos/Runner/DebugProfile.entitlements
+100644 4789daa6a443eefa7f3f729164a18351e06e9800 0	atv_2/atv2_flutter/macos/Runner/Info.plist
+100644 3cc05eb23491684aae1c51ce94668a142bad5125 0	atv_2/atv2_flutter/macos/Runner/MainFlutterWindow.swift
+100644 852fa1a4728ae4789e3bca55dd07caef3b41f2a5 0	atv_2/atv2_flutter/macos/Runner/Release.entitlements
+100644 61f3bd1fc504c3b78271416d8cfd14faa1dae2b4 0	atv_2/atv2_flutter/macos/RunnerTests/RunnerTests.swift
+100644 6ebab2f9e374cf5240cf7be98279bec752c8a4bb 0	atv_2/atv2_flutter/pubspec.lock
+100644 598974d665073e2612ee0c5290158c441bcf92df 0	atv_2/atv2_flutter/pubspec.yaml
+100644 b8c0ae80e40b0c00273388d23dc90356180b3ae7 0	atv_2/atv2_flutter/test/widget_test.dart
+100644 8aaa46ac1ae21512746f852a42ba87e4165dfdd1 0	atv_2/atv2_flutter/web/favicon.png
+100644 b749bfef07473333cf1dd31e9eed89862a5d52aa 0	atv_2/atv2_flutter/web/icons/Icon-192.png
+100644 88cfd48dff1169879ba46840804b412fe02fefd6 0	atv_2/atv2_flutter/web/icons/Icon-512.png
+100644 eb9b4d76e525556d5d89141648c724331630325d 0	atv_2/atv2_flutter/web/icons/Icon-maskable-192.png
+100644 d69c56691fbdb0b7efa65097c7cc1edac12a6d3e 0	atv_2/atv2_flutter/web/icons/Icon-maskable-512.png
+100644 9d0cfc273aa19a87a95596598c3e5adb2cd74aca 0	atv_2/atv2_flutter/web/index.html
+100644 42ebaf47dbb0609962fbe89054556344813dcdec 0	atv_2/atv2_flutter/web/manifest.json
+---
+GIT LS-FILES atv_login/login_flutter:
+100644 3820a95c65c3e5983cc66d481e2e68706a750090 0	atv_login/login_flutter/atv2/.gitignore
+100644 26d3e693aeabe21b7db183b6b940e5fad51cf42c 0	atv_login/login_flutter/atv2/.metadata
+100644 8e4356bf8cb5a4dbed3e3741138974e1b2437008 0	atv_login/login_flutter/atv2/README.md
+100644 0d2902135caece481a035652d88970c80e29cc7e 0	atv_login/login_flutter/atv2/analysis_options.yaml
+100644 be3943c96d8eed92e2a329ce8327616d5e7dc440 0	atv_login/login_flutter/atv2/android/.gitignore
+100644 e67634c3d0f3f79d7e7e9db43eff1653139c858a 0	atv_login/login_flutter/atv2/android/app/build.gradle.kts
+100644 399f6981d5d35475eb18e6068ae67cdd7c731978 0	atv_login/login_flutter/atv2/android/app/src/debug/AndroidManifest.xml
+100644 5f63ba416f4d35fa0117a618d64b217bf4ba82f7 0	atv_login/login_flutter/atv2/android/app/src/main/AndroidManifest.xml
+100644 aabcf921174709e06b4cc2878b270f6dc5891578 0	atv_login/login_flutter/atv2/android/app/src/main/kotlin/com/example/atv2/MainActivity.kt
+100644 f74085f3f6a2b995f8ad1f9ff7b2c46dc118a9e0 0	atv_login/login_flutter/atv2/android/app/src/main/res/drawable-v21/launch_background.xml
+100644 304732f8842013497e14bd02f67a55f2614fb8f7 0	atv_login/login_flutter/atv2/android/app/src/main/res/drawable/launch_background.xml
+100644 db77bb4b7b0906d62b1847e87f15cdcacf6a4f29 0	atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+100644 17987b79bb8a35cc66c3c1fd44f5a5526c1b78be 0	atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+100644 09d4391482be68e9e4a07fab769b5de337d16eb1 0	atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+100644 d5f1c8d34e7a88e3f88bea192c3a370d44689c3c 0	atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+100644 4d6372eebdb28e45604e46eeda8dd24651419bc0 0	atv_login/login_flutter/atv2/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+100644 06952be745f9fa6fa75196e830d9578eb2ee631d 0	atv_login/login_flutter/atv2/android/app/src/main/res/values-night/styles.xml
+100644 cb1ef88056edd1caf99a935e434e7ff6943a0ef6 0	atv_login/login_flutter/atv2/android/app/src/main/res/values/styles.xml
+100644 399f6981d5d35475eb18e6068ae67cdd7c731978 0	atv_login/login_flutter/atv2/android/app/src/profile/AndroidManifest.xml
+100644 dbee657bb5b9158516486b3a1b47ef8b6fc72a2a 0	atv_login/login_flutter/atv2/android/build.gradle.kts
+100644 fbee1d8cdafcdef3dfd5e228d9cc1688165504a0 0	atv_login/login_flutter/atv2/android/gradle.properties
+100644 e4ef43fb98df49e4a065ae4c2777f54463bf65b7 0	atv_login/login_flutter/atv2/android/gradle/wrapper/gradle-wrapper.properties
+100644 ca7fe065c167b304c620950482ab6349d0ab124a 0	atv_login/login_flutter/atv2/android/settings.gradle.kts
+100644 7a7f9873ad7dceb4dc17087fb06c800fa0191376 0	atv_login/login_flutter/atv2/ios/.gitignore
+100644 1dc6cf7652bad3d20b93a4d3e324c3d5dada2345 0	atv_login/login_flutter/atv2/ios/Flutter/AppFrameworkInfo.plist
+100644 592ceee85b89bd111b779db6116b130509ab6d4b 0	atv_login/login_flutter/atv2/ios/Flutter/Debug.xcconfig
+100644 592ceee85b89bd111b779db6116b130509ab6d4b 0	atv_login/login_flutter/atv2/ios/Flutter/Release.xcconfig
+100644 eca85703c3f166bb20e1a615f43b96fb6b5ea543 0	atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.pbxproj
+100644 919434a6254f0e9651f402737811be6634a03e9c 0	atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644 0	atv_login/login_flutter/atv2/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+100644 e3773d42e24c8bb3b9070fc9d10d62032787035e 0	atv_login/login_flutter/atv2/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+100644 1d526a16ed0f1cd0c2409d848bf489b93fefa3b2 0	atv_login/login_flutter/atv2/ios/Runner.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/atv2/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644 0	atv_login/login_flutter/atv2/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+100644 626664468b8914efda0addf1322b12b8c0071710 0	atv_login/login_flutter/atv2/ios/Runner/AppDelegate.swift
+100644 d36b1fab2d9dea668a4f83df94d525897d9e68dd 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+100644 dc9ada4725e9b0ddb1deab583e5b5102493aa332 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+100644 7353c41ecf9ca08017312dc233d9830079b50717 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+100644 797d452e458972bab9d994556c8305db4c827017 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+100644 6ed2d933e1120817fe9182483a228007b18ab6ae 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+100644 4cd7b0099ca80c806f8fe495613e8d6c69460d76 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+100644 fe730945a01f64a61e2235dbe3f45b08f7729182 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+100644 321773cd857a8a0f0c9c7d3dc3f5ff4fb298dc10 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+100644 797d452e458972bab9d994556c8305db4c827017 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+100644 502f463a9bc882b461c96aadf492d1729e49e725 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+100644 0ec303439225b78712f49115768196d8d76f6790 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+100644 0ec303439225b78712f49115768196d8d76f6790 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+100644 e9f5fea27c705180eb716271f41b582e76dcbd90 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+100644 84ac32ae7d989f82d5e46a60405adcc8279e8001 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+100644 8953cba09064923c5daf2d37e7c3c836ccdd794b 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+100644 0467bf12aa4d28f374bb26596605a46dcbb3e7c8 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+100644 0bedcf2fd46788ae3a01a423467513ff59b5c120 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+100644 89c2725b70f1882be97f5214fafe22d27a0ec01e 0	atv_login/login_flutter/atv2/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+100644 f2e259c7c9390ff69a6bbe1e0907e6dc366848e7 0	atv_login/login_flutter/atv2/ios/Runner/Base.lproj/LaunchScreen.storyboard
+100644 f3c28516fb38e64d88cfcf5fb1791175df078f2f 0	atv_login/login_flutter/atv2/ios/Runner/Base.lproj/Main.storyboard
+100644 b2a2740ddd2ca6c1b22a19b5fded0d6bcdfd349a 0	atv_login/login_flutter/atv2/ios/Runner/Info.plist
+100644 308a2a560b42f17aaf3c36e4e9c8cd07182fbb7e 0	atv_login/login_flutter/atv2/ios/Runner/Runner-Bridging-Header.h
+100644 86a7c3b1b6119f7dbdb8cec74f1b5b3e076bf949 0	atv_login/login_flutter/atv2/ios/RunnerTests/RunnerTests.swift
+100644 319e47c81cd6e7cad6cb137a251e5f13e0421a3f 0	atv_login/login_flutter/atv2/lib/main.dart
+100644 fbaa5a3ae1aa0a05f0b9bd05f73f9937198d0eb2 0	atv_login/login_flutter/atv2/lib/pag/tela_detalhes.dart
+100644 1de65489c554e28296450dfd81ee1fb339b1a22e 0	atv_login/login_flutter/atv2/lib/pag/tela_home.dart
+100644 77c6edf678e85baa6ed01012b6012fe3d277d42d 0	atv_login/login_flutter/atv2/lib/pag/tela_revisao.dart
+100644 d3896c98444fbe7288d434169a28c532258a4466 0	atv_login/login_flutter/atv2/linux/.gitignore
+100644 f5d22987c315d1ec3c89b638adad1ef3afd12f8c 0	atv_login/login_flutter/atv2/linux/CMakeLists.txt
+100644 d5bd01648a96d50136b2a97c8bb9aa5b711f6c39 0	atv_login/login_flutter/atv2/linux/flutter/CMakeLists.txt
+100644 e71a16d23d05881b554326e645083799ab9bfc5e 0	atv_login/login_flutter/atv2/linux/flutter/generated_plugin_registrant.cc
+100644 e0f0a47bc08f30b550b47b01de4c9206b6824dd9 0	atv_login/login_flutter/atv2/linux/flutter/generated_plugin_registrant.h
+100644 2e1de87a7eb61e17463f7406106f6c413533cecf 0	atv_login/login_flutter/atv2/linux/flutter/generated_plugins.cmake
+100644 e97dabc7028e16c6d9ec74f1e2fb677a93ba81b5 0	atv_login/login_flutter/atv2/linux/runner/CMakeLists.txt
+100644 e7c5c54370372a4cdde7288a32733998d87bd767 0	atv_login/login_flutter/atv2/linux/runner/main.cc
+100644 f5050bbbf0a62e6c226407f2569dfe462d43417c 0	atv_login/login_flutter/atv2/linux/runner/my_application.cc
+100644 db16367a77d061e7c4b63e46b8aea134ade776d4 0	atv_login/login_flutter/atv2/linux/runner/my_application.h
+100644 746adbb6b9e14b7e685c91e280a4d37a672afbd8 0	atv_login/login_flutter/atv2/macos/.gitignore
+100644 c2efd0b608ba84712fb3e1d01122468a50c7fba1 0	atv_login/login_flutter/atv2/macos/Flutter/Flutter-Debug.xcconfig
+100644 c2efd0b608ba84712fb3e1d01122468a50c7fba1 0	atv_login/login_flutter/atv2/macos/Flutter/Flutter-Release.xcconfig
+100644 724bb2ac324b0c74e7dd564952ee695eee68438a 0	atv_login/login_flutter/atv2/macos/Flutter/GeneratedPluginRegistrant.swift
+100644 e325b0b66ba53a902d00c285ec2c4d812c107b32 0	atv_login/login_flutter/atv2/macos/Runner.xcodeproj/project.pbxproj
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/atv2/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 c9f330358a8f0a3ba748cad88dfb9bbf4961c165 0	atv_login/login_flutter/atv2/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+100644 1d526a16ed0f1cd0c2409d848bf489b93fefa3b2 0	atv_login/login_flutter/atv2/macos/Runner.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/atv2/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 b3c176141221dbe2b40d3e36942b15068ba48677 0	atv_login/login_flutter/atv2/macos/Runner/AppDelegate.swift
+100644 a2ec33f19f110ebff51a23342d7bc29ec9a1aaa6 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+100644 82b6f9d9a33e198f5747104729e1fcef999772a5 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+100644 13b35eba55c6dabc3aac36f33d859266c18fa0d0 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+100644 0a3f5fa40fb3d1e0710331a48de5d256da3f275d 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+100644 bdb57226d5f2bd20f11934f4903f16459cf52379 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+100644 f083318e09ca1b6b8484b1694a149f0c5d5cac1d 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+100644 326c0e72c9d820600887813b3b98d0dd69c5d4e8 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+100644 2f1632cfddf3d9dade342351e627a0a75609fb46 0	atv_login/login_flutter/atv2/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+100644 80e867a4e06b4dc26d0a2b327cbd54041addc50a 0	atv_login/login_flutter/atv2/macos/Runner/Base.lproj/MainMenu.xib
+100644 c0ed0e9f04dc8d00b5a53380a17b7760b572c598 0	atv_login/login_flutter/atv2/macos/Runner/Configs/AppInfo.xcconfig
+100644 36b0fd9464f45b33f482e64bea579787e142affa 0	atv_login/login_flutter/atv2/macos/Runner/Configs/Debug.xcconfig
+100644 dff4f49561c816f70eaea557d889d31cf63447ac 0	atv_login/login_flutter/atv2/macos/Runner/Configs/Release.xcconfig
+100644 42bcbf4780b187e80025b7917058bcb882012aa1 0	atv_login/login_flutter/atv2/macos/Runner/Configs/Warnings.xcconfig
+100644 dddb8a30c851e7ef5b16a9108934bd1217b6b43f 0	atv_login/login_flutter/atv2/macos/Runner/DebugProfile.entitlements
+100644 4789daa6a443eefa7f3f729164a18351e06e9800 0	atv_login/login_flutter/atv2/macos/Runner/Info.plist
+100644 3cc05eb23491684aae1c51ce94668a142bad5125 0	atv_login/login_flutter/atv2/macos/Runner/MainFlutterWindow.swift
+100644 852fa1a4728ae4789e3bca55dd07caef3b41f2a5 0	atv_login/login_flutter/atv2/macos/Runner/Release.entitlements
+100644 61f3bd1fc504c3b78271416d8cfd14faa1dae2b4 0	atv_login/login_flutter/atv2/macos/RunnerTests/RunnerTests.swift
+100644 2b996a5dec8c079216e2af1194155f8291614eec 0	atv_login/login_flutter/atv2/pubspec.lock
+100644 2ff6d560f84d03ee4018cee66201fc5e0290970d 0	atv_login/login_flutter/atv2/pubspec.yaml
+100644 b8c0ae80e40b0c00273388d23dc90356180b3ae7 0	atv_login/login_flutter/atv2/test/widget_test.dart
+100644 8aaa46ac1ae21512746f852a42ba87e4165dfdd1 0	atv_login/login_flutter/atv2/web/favicon.png
+100644 b749bfef07473333cf1dd31e9eed89862a5d52aa 0	atv_login/login_flutter/atv2/web/icons/Icon-192.png
+100644 88cfd48dff1169879ba46840804b412fe02fefd6 0	atv_login/login_flutter/atv2/web/icons/Icon-512.png
+100644 eb9b4d76e525556d5d89141648c724331630325d 0	atv_login/login_flutter/atv2/web/icons/Icon-maskable-192.png
+100644 d69c56691fbdb0b7efa65097c7cc1edac12a6d3e 0	atv_login/login_flutter/atv2/web/icons/Icon-maskable-512.png
+100644 9d0cfc273aa19a87a95596598c3e5adb2cd74aca 0	atv_login/login_flutter/atv2/web/index.html
+100644 42ebaf47dbb0609962fbe89054556344813dcdec 0	atv_login/login_flutter/atv2/web/manifest.json
+100644 d492d0d98c8fdc9f93ad2543bb4f531803e9df72 0	atv_login/login_flutter/atv2/windows/.gitignore
+100644 bc153995145137c272dce3b34e4c0ed4d3126dcd 0	atv_login/login_flutter/atv2/windows/CMakeLists.txt
+100644 903f4899d6fced0eb941e159f7322b21b320c40c 0	atv_login/login_flutter/atv2/windows/flutter/CMakeLists.txt
+100644 8b6d4680af388f28db8742ef7fb8246e2bb1fffb 0	atv_login/login_flutter/atv2/windows/flutter/generated_plugin_registrant.cc
+100644 dc139d85a93101cc0f6e9db03a3e1a9f68e8dd7e 0	atv_login/login_flutter/atv2/windows/flutter/generated_plugin_registrant.h
+100644 b93c4c30c16703f640bc38523e56204ade09399e 0	atv_login/login_flutter/atv2/windows/flutter/generated_plugins.cmake
+100644 394917c053a04daa76d8b94f0a02db0bd99e1034 0	atv_login/login_flutter/atv2/windows/runner/CMakeLists.txt
+100644 e1b5e8f6b830bbc1d23ba1ab5b6ec01e30e8520b 0	atv_login/login_flutter/atv2/windows/runner/Runner.rc
+100644 955ee3038f988929fac2dedb6a307ebd45dfcfd7 0	atv_login/login_flutter/atv2/windows/runner/flutter_window.cpp
+100644 6da0652f05f28fc6950cec20ebdfbae89b665479 0	atv_login/login_flutter/atv2/windows/runner/flutter_window.h
+100644 1bb60ba18563a119f6549c4774aae667aca9867a 0	atv_login/login_flutter/atv2/windows/runner/main.cpp
+100644 66a65d1e4a79f230031ec0e0959a721039e7282f 0	atv_login/login_flutter/atv2/windows/runner/resource.h
+100644 c04e20caf6370ebb9253ad831cc31de4a9c965f6 0	atv_login/login_flutter/atv2/windows/runner/resources/app_icon.ico
+100644 153653e8d67f81b901d28257a65908f3278e058d 0	atv_login/login_flutter/atv2/windows/runner/runner.exe.manifest
+100644 3a0b46511a71b464dac72d693faae6ea0f7e3b2e 0	atv_login/login_flutter/atv2/windows/runner/utils.cpp
+100644 3879d54755798567f0f318d63340508d5668eb96 0	atv_login/login_flutter/atv2/windows/runner/utils.h
+100644 60608d0fe5bff3a7a7e05d5a232944a1a8effe5f 0	atv_login/login_flutter/atv2/windows/runner/win32_window.cpp
+100644 e901dde684ea8ba25c50ea5dc7d5900da31a30d4 0	atv_login/login_flutter/atv2/windows/runner/win32_window.h
+100644 3820a95c65c3e5983cc66d481e2e68706a750090 0	atv_login/login_flutter/aula1/aula1/.gitignore
+100644 26d3e693aeabe21b7db183b6b940e5fad51cf42c 0	atv_login/login_flutter/aula1/aula1/.metadata
+100644 e5034e0dba5c7c7883dbd90fadd68a430d19f57e 0	atv_login/login_flutter/aula1/aula1/README.md
+100644 0d2902135caece481a035652d88970c80e29cc7e 0	atv_login/login_flutter/aula1/aula1/analysis_options.yaml
+100644 be3943c96d8eed92e2a329ce8327616d5e7dc440 0	atv_login/login_flutter/aula1/aula1/android/.gitignore
+100644 a3111b5f4af18aee05a7a6511c094c784bcaf099 0	atv_login/login_flutter/aula1/aula1/android/app/build.gradle.kts
+100644 399f6981d5d35475eb18e6068ae67cdd7c731978 0	atv_login/login_flutter/aula1/aula1/android/app/src/debug/AndroidManifest.xml
+100644 4576aeac865c45deb568f5e18a03ac08b6865c92 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/AndroidManifest.xml
+100644 12e72b3dbb5b482fde64bee00380a050f2940a93 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/kotlin/com/example/aula1/MainActivity.kt
+100644 f74085f3f6a2b995f8ad1f9ff7b2c46dc118a9e0 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/drawable-v21/launch_background.xml
+100644 304732f8842013497e14bd02f67a55f2614fb8f7 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/drawable/launch_background.xml
+100644 db77bb4b7b0906d62b1847e87f15cdcacf6a4f29 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+100644 17987b79bb8a35cc66c3c1fd44f5a5526c1b78be 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+100644 09d4391482be68e9e4a07fab769b5de337d16eb1 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+100644 d5f1c8d34e7a88e3f88bea192c3a370d44689c3c 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+100644 4d6372eebdb28e45604e46eeda8dd24651419bc0 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+100644 06952be745f9fa6fa75196e830d9578eb2ee631d 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/values-night/styles.xml
+100644 cb1ef88056edd1caf99a935e434e7ff6943a0ef6 0	atv_login/login_flutter/aula1/aula1/android/app/src/main/res/values/styles.xml
+100644 399f6981d5d35475eb18e6068ae67cdd7c731978 0	atv_login/login_flutter/aula1/aula1/android/app/src/profile/AndroidManifest.xml
+100644 dbee657bb5b9158516486b3a1b47ef8b6fc72a2a 0	atv_login/login_flutter/aula1/aula1/android/build.gradle.kts
+100644 fbee1d8cdafcdef3dfd5e228d9cc1688165504a0 0	atv_login/login_flutter/aula1/aula1/android/gradle.properties
+100644 e4ef43fb98df49e4a065ae4c2777f54463bf65b7 0	atv_login/login_flutter/aula1/aula1/android/gradle/wrapper/gradle-wrapper.properties
+100644 ca7fe065c167b304c620950482ab6349d0ab124a 0	atv_login/login_flutter/aula1/aula1/android/settings.gradle.kts
+100644 7a7f9873ad7dceb4dc17087fb06c800fa0191376 0	atv_login/login_flutter/aula1/aula1/ios/.gitignore
+100644 1dc6cf7652bad3d20b93a4d3e324c3d5dada2345 0	atv_login/login_flutter/aula1/aula1/ios/Flutter/AppFrameworkInfo.plist
+100644 592ceee85b89bd111b779db6116b130509ab6d4b 0	atv_login/login_flutter/aula1/aula1/ios/Flutter/Debug.xcconfig
+100644 592ceee85b89bd111b779db6116b130509ab6d4b 0	atv_login/login_flutter/aula1/aula1/ios/Flutter/Release.xcconfig
+100644 d4a1eebe82cb00ca1839ba6f5ea29655b68b2241 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.pbxproj
+100644 919434a6254f0e9651f402737811be6634a03e9c 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+100644 e3773d42e24c8bb3b9070fc9d10d62032787035e 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+100644 1d526a16ed0f1cd0c2409d848bf489b93fefa3b2 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644 0	atv_login/login_flutter/aula1/aula1/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+100644 626664468b8914efda0addf1322b12b8c0071710 0	atv_login/login_flutter/aula1/aula1/ios/Runner/AppDelegate.swift
+100644 d36b1fab2d9dea668a4f83df94d525897d9e68dd 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+100644 dc9ada4725e9b0ddb1deab583e5b5102493aa332 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+100644 7353c41ecf9ca08017312dc233d9830079b50717 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+100644 797d452e458972bab9d994556c8305db4c827017 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+100644 6ed2d933e1120817fe9182483a228007b18ab6ae 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+100644 4cd7b0099ca80c806f8fe495613e8d6c69460d76 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+100644 fe730945a01f64a61e2235dbe3f45b08f7729182 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+100644 321773cd857a8a0f0c9c7d3dc3f5ff4fb298dc10 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+100644 797d452e458972bab9d994556c8305db4c827017 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+100644 502f463a9bc882b461c96aadf492d1729e49e725 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+100644 0ec303439225b78712f49115768196d8d76f6790 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+100644 0ec303439225b78712f49115768196d8d76f6790 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+100644 e9f5fea27c705180eb716271f41b582e76dcbd90 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+100644 84ac32ae7d989f82d5e46a60405adcc8279e8001 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+100644 8953cba09064923c5daf2d37e7c3c836ccdd794b 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+100644 0467bf12aa4d28f374bb26596605a46dcbb3e7c8 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+100644 0bedcf2fd46788ae3a01a423467513ff59b5c120 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+100644 9da19eacad3b03bb08bbddbbf4ac48dd78b3d838 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+100644 89c2725b70f1882be97f5214fafe22d27a0ec01e 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+100644 f2e259c7c9390ff69a6bbe1e0907e6dc366848e7 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Base.lproj/LaunchScreen.storyboard
+100644 f3c28516fb38e64d88cfcf5fb1791175df078f2f 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Base.lproj/Main.storyboard
+100644 412399cb9f4aa89b9cacc167d88dc9baa05d5514 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Info.plist
+100644 308a2a560b42f17aaf3c36e4e9c8cd07182fbb7e 0	atv_login/login_flutter/aula1/aula1/ios/Runner/Runner-Bridging-Header.h
+100644 86a7c3b1b6119f7dbdb8cec74f1b5b3e076bf949 0	atv_login/login_flutter/aula1/aula1/ios/RunnerTests/RunnerTests.swift
+100644 9ba1180432d9dcc390f92255f140105cf00eaa04 0	atv_login/login_flutter/aula1/aula1/lib/main.dart
+100644 d3896c98444fbe7288d434169a28c532258a4466 0	atv_login/login_flutter/aula1/aula1/linux/.gitignore
+100644 b698348e23b63432f7972b688ea2cfa7511a6a6b 0	atv_login/login_flutter/aula1/aula1/linux/CMakeLists.txt
+100644 d5bd01648a96d50136b2a97c8bb9aa5b711f6c39 0	atv_login/login_flutter/aula1/aula1/linux/flutter/CMakeLists.txt
+100644 e71a16d23d05881b554326e645083799ab9bfc5e 0	atv_login/login_flutter/aula1/aula1/linux/flutter/generated_plugin_registrant.cc
+100644 e0f0a47bc08f30b550b47b01de4c9206b6824dd9 0	atv_login/login_flutter/aula1/aula1/linux/flutter/generated_plugin_registrant.h
+100644 2e1de87a7eb61e17463f7406106f6c413533cecf 0	atv_login/login_flutter/aula1/aula1/linux/flutter/generated_plugins.cmake
+100644 e97dabc7028e16c6d9ec74f1e2fb677a93ba81b5 0	atv_login/login_flutter/aula1/aula1/linux/runner/CMakeLists.txt
+100644 e7c5c54370372a4cdde7288a32733998d87bd767 0	atv_login/login_flutter/aula1/aula1/linux/runner/main.cc
+100644 ee1fdef40230f1bc0fc0ab3a180771f255de1162 0	atv_login/login_flutter/aula1/aula1/linux/runner/my_application.cc
+100644 db16367a77d061e7c4b63e46b8aea134ade776d4 0	atv_login/login_flutter/aula1/aula1/linux/runner/my_application.h
+100644 746adbb6b9e14b7e685c91e280a4d37a672afbd8 0	atv_login/login_flutter/aula1/aula1/macos/.gitignore
+100644 c2efd0b608ba84712fb3e1d01122468a50c7fba1 0	atv_login/login_flutter/aula1/aula1/macos/Flutter/Flutter-Debug.xcconfig
+100644 c2efd0b608ba84712fb3e1d01122468a50c7fba1 0	atv_login/login_flutter/aula1/aula1/macos/Flutter/Flutter-Release.xcconfig
+100644 cccf817a52206e8a8eef501faed292993ff21a31 0	atv_login/login_flutter/aula1/aula1/macos/Flutter/GeneratedPluginRegistrant.swift
+100644 fd2e4ba310326cf6fd5a30c461fbc493d16828b3 0	atv_login/login_flutter/aula1/aula1/macos/Runner.xcodeproj/project.pbxproj
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/aula1/aula1/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 0813ad6887fe1b32e1c0b3aacad6705cba15817f 0	atv_login/login_flutter/aula1/aula1/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+100644 1d526a16ed0f1cd0c2409d848bf489b93fefa3b2 0	atv_login/login_flutter/aula1/aula1/macos/Runner.xcworkspace/contents.xcworkspacedata
+100644 18d981003d68d0546c4804ac2ff47dd97c6e7921 0	atv_login/login_flutter/aula1/aula1/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+100644 b3c176141221dbe2b40d3e36942b15068ba48677 0	atv_login/login_flutter/aula1/aula1/macos/Runner/AppDelegate.swift
+100644 a2ec33f19f110ebff51a23342d7bc29ec9a1aaa6 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+100644 82b6f9d9a33e198f5747104729e1fcef999772a5 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+100644 13b35eba55c6dabc3aac36f33d859266c18fa0d0 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+100644 0a3f5fa40fb3d1e0710331a48de5d256da3f275d 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+100644 bdb57226d5f2bd20f11934f4903f16459cf52379 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+100644 f083318e09ca1b6b8484b1694a149f0c5d5cac1d 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+100644 326c0e72c9d820600887813b3b98d0dd69c5d4e8 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+100644 2f1632cfddf3d9dade342351e627a0a75609fb46 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+100644 80e867a4e06b4dc26d0a2b327cbd54041addc50a 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Base.lproj/MainMenu.xib
+100644 0c39d3f7a6a1f59de5fa0e00466737eaa4b2e00f 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/AppInfo.xcconfig
+100644 36b0fd9464f45b33f482e64bea579787e142affa 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/Debug.xcconfig
+100644 dff4f49561c816f70eaea557d889d31cf63447ac 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/Release.xcconfig
+100644 42bcbf4780b187e80025b7917058bcb882012aa1 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Configs/Warnings.xcconfig
+100644 dddb8a30c851e7ef5b16a9108934bd1217b6b43f 0	atv_login/login_flutter/aula1/aula1/macos/Runner/DebugProfile.entitlements
+100644 4789daa6a443eefa7f3f729164a18351e06e9800 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Info.plist
+100644 3cc05eb23491684aae1c51ce94668a142bad5125 0	atv_login/login_flutter/aula1/aula1/macos/Runner/MainFlutterWindow.swift
+100644 852fa1a4728ae4789e3bca55dd07caef3b41f2a5 0	atv_login/login_flutter/aula1/aula1/macos/Runner/Release.entitlements
+100644 61f3bd1fc504c3b78271416d8cfd14faa1dae2b4 0	atv_login/login_flutter/aula1/aula1/macos/RunnerTests/RunnerTests.swift
+100644 ef82fba3418102283dbcc4795d16007ccad76231 0	atv_login/login_flutter/aula1/aula1/pubspec.lock
+100644 e913ab5223b3009e97d072185e31d57b7a247e40 0	atv_login/login_flutter/aula1/aula1/pubspec.yaml
+100644 ed62904d056887d811f60eb0950c5a493a429fdb 0	atv_login/login_flutter/aula1/aula1/test/widget_test.dart
+100644 8aaa46ac1ae21512746f852a42ba87e4165dfdd1 0	atv_login/login_flutter/aula1/aula1/web/favicon.png
+100644 b749bfef07473333cf1dd31e9eed89862a5d52aa 0	atv_login/login_flutter/aula1/aula1/web/icons/Icon-192.png
+100644 88cfd48dff1169879ba46840804b412fe02fefd6 0	atv_login/login_flutter/aula1/aula1/web/icons/Icon-512.png
+100644 eb9b4d76e525556d5d89141648c724331630325d 0	atv_login/login_flutter/aula1/aula1/web/icons/Icon-maskable-192.png
+100644 d69c56691fbdb0b7efa65097c7cc1edac12a6d3e 0	atv_login/login_flutter/aula1/aula1/web/icons/Icon-maskable-512.png
+100644 644bbe64b1a110ec94759ba9a19b612fbc1ca1d9 0	atv_login/login_flutter/aula1/aula1/web/index.html
+100644 0bc581805041fcdb2de624716909b2c365973dc8 0	atv_login/login_flutter/aula1/aula1/web/manifest.json
+100644 d492d0d98c8fdc9f93ad2543bb4f531803e9df72 0	atv_login/login_flutter/aula1/aula1/windows/.gitignore
+100644 3e1253d83ddc7e2988d2b9154277b2a9c4db16e9 0	atv_login/login_flutter/aula1/aula1/windows/CMakeLists.txt
+100644 903f4899d6fced0eb941e159f7322b21b320c40c 0	atv_login/login_flutter/aula1/aula1/windows/flutter/CMakeLists.txt
+100644 8b6d4680af388f28db8742ef7fb8246e2bb1fffb 0	atv_login/login_flutter/aula1/aula1/windows/flutter/generated_plugin_registrant.cc
+100644 dc139d85a93101cc0f6e9db03a3e1a9f68e8dd7e 0	atv_login/login_flutter/aula1/aula1/windows/flutter/generated_plugin_registrant.h
+100644 b93c4c30c16703f640bc38523e56204ade09399e 0	atv_login/login_flutter/aula1/aula1/windows/flutter/generated_plugins.cmake
+100644 394917c053a04daa76d8b94f0a02db0bd99e1034 0	atv_login/login_flutter/aula1/aula1/windows/runner/CMakeLists.txt
+100644 4239da2ffc0551fcc9067c5c78a7534e89e6f76f 0	atv_login/login_flutter/aula1/aula1/windows/runner/Runner.rc
+100644 955ee3038f988929fac2dedb6a307ebd45dfcfd7 0	atv_login/login_flutter/aula1/aula1/windows/runner/flutter_window.cpp
+100644 6da0652f05f28fc6950cec20ebdfbae89b665479 0	atv_login/login_flutter/aula1/aula1/windows/runner/flutter_window.h
+100644 d5aa913268be0a2cde2cf476ed2d9dba28ad894a 0	atv_login/login_flutter/aula1/aula1/windows/runner/main.cpp
+100644 66a65d1e4a79f230031ec0e0959a721039e7282f 0	atv_login/login_flutter/aula1/aula1/windows/runner/resource.h
+100644 c04e20caf6370ebb9253ad831cc31de4a9c965f6 0	atv_login/login_flutter/aula1/aula1/windows/runner/resources/app_icon.ico
+100644 153653e8d67f81b901d28257a65908f3278e058d 0	atv_login/login_flutter/aula1/aula1/windows/runner/runner.exe.manifest
+100644 3a0b46511a71b464dac72d693faae6ea0f7e3b2e 0	atv_login/login_flutter/aula1/aula1/windows/runner/utils.cpp
+100644 3879d54755798567f0f318d63340508d5668eb96 0	atv_login/login_flutter/aula1/aula1/windows/runner/utils.h
+100644 60608d0fe5bff3a7a7e05d5a232944a1a8effe5f 0	atv_login/login_flutter/aula1/aula1/windows/runner/win32_window.cpp
+100644 e901dde684ea8ba25c50ea5dc7d5900da31a30d4 0	atv_login/login_flutter/aula1/aula1/windows/runner/win32_window.h
+100644 fa228bfba348222c89562f6ce624971d12d20d34 0	atv_login/login_flutter/download_rede_interna (6).zip
+---
